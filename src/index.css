@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+  --bg: #0a0b10;
+  --bg-glow-1: #2a2f6e;
+  --bg-glow-2: #1a3a4a;
+  --panel-bg: rgba(24, 27, 38, 0.68);
+  --panel-bg-solid: #181b26;
+  --panel-border: rgba(255, 255, 255, 0.08);
+  --panel-border-strong: rgba(255, 255, 255, 0.14);
+  --text: #e9eaf2;
+  --text-dim: #9096ab;
+  --text-faint: #656b80;
+  --accent: #7c8cff;
+  --accent-2: #63e2c8;
+  --accent-hover: #93a1ff;
+  --accent-grad: linear-gradient(135deg, #7c8cff 0%, #b17cff 55%, #63e2c8 100%);
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --shadow-panel: 0 1px 1px rgba(0, 0, 0, 0.2), 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 0 0 1px rgba(124, 140, 255, 0.15), 0 0 40px -8px rgba(124, 140, 255, 0.25);
+
+  font: 16px/1.55 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background:
+    radial-gradient(680px 420px at 12% -8%, color-mix(in srgb, var(--bg-glow-1) 32%, transparent), transparent 70%),
+    radial-gradient(560px 360px at 92% 8%, color-mix(in srgb, var(--bg-glow-2) 28%, transparent), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+  margin: 0;
+  color: var(--text);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+}
